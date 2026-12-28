@@ -1,0 +1,4 @@
+metric,trend,p_value,sen_slope,units
+Mean annual flow,no trend,0.4477,4.81,cfs per decade
+7-day low flow,increasing,0.0,2.36,cfs per decade
+Center of timing,decreasing,0.0478,-0.8,days per decade
